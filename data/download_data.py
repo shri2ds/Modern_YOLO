@@ -1,8 +1,7 @@
 from roboflow import Roboflow
 import os
 
-# REPLACE with your actual details from the Roboflow "Download" tab
-API_KEY = "7epJutd1mdzFczq8nrMt"
+API_KEY = <ROBO_FLOW_API_KEY>
 WORKSPACE = "computer-vision-z8xoc"  # e.g., "pothole-project"
 PROJECT = "pothole-atikur-rahman-chitholian"  # e.g., "pothole-detection-v1"
 VERSION = 1  # usually 1 or 2
