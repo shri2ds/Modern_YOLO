@@ -1,1 +1,0 @@
-# script to convert .pt to .onnx or TensorRT.
