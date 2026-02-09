@@ -46,13 +46,19 @@ pip install -r requirements.txt
 ```
 
 ### 2. Data Setup
-We use the Atikur Rahman Chitholian Pothole Dataset (~665 images) hosted on Roboflow.
-Run the automated downloader:
-```bash
-python data/download_data.py
-```
+We use the **Atikur Rahman Chitholian Pothole Dataset** (~665 images) hosted on Roboflow.
 
-Note: This script automatically handles API authentication (if keys are set) or uses the public project access.
+1.  **Get your API Key:** Sign up/Log in to [Roboflow](https://roboflow.com) and retrieve your API Key from your Workspace Settings.
+2.  **Configure Script:** Open `data/download_data.py` and paste your key into the `API_KEY` variable:
+    ```python
+    # data/download_data.py
+    API_KEY = "xyZ..." # Replace with your actual key
+    ```
+3.  **Run Ingestion:**
+    ```bash
+    python data/download_data.py
+    python fix_paths.py
+    ```
 
 ### 3. Training 
 Start the training pipeline. The script automatically detects if you are on Apple Silicon (Mac) and enables MPS acceleration.
