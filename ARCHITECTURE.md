@@ -32,5 +32,5 @@ We chose YOLOv11 (2024) over previous iterations (v1, v3, v5) for three specific
 * **Result:** Much tighter bounding boxes around the pothole edges.
 
 ## 3. Performance Metrics
-* **Target mAP@50:** >90%
-* **Inference Speed:** ~4ms per image on T4 GPU (Real-time ready).
+* **Target mAP@50:** >70%
+* **Inference Speed:** ~50ms per image on MPS(Mac Machine).
