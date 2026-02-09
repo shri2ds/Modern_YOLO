@@ -20,7 +20,7 @@ modern-pothole-detection/
 │
 ├── models/                 # Model artifacts
 │   ├── yolo11n.pt          # Base weights
-│   └── runs/               # Training logs & best weights
+│   └── yolo**/             # Training logs & best weights
 │
 ├── notebooks/              # Analysis & Experiments
 │   ├── 01_EDA.ipynb        # Exploratory Data Analysis
@@ -28,6 +28,9 @@ modern-pothole-detection/
 │
 ├── src/                    # Source code
 │   └── inference_utils.py  # Production inference logic
+│   └── export_model.py     # Convert model to onnx format
+│   └── inference.py        # A script to run the model on a single video or image.
+│   └── plots.py            # Custom code to draw bounding boxes
 │
 ├── train.py                # Main training entry point
 ├── requirements.txt        # Dependencies
